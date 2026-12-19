@@ -33379,4 +33379,16 @@ Datum,Zeitzone,von,bis,Datenkategorie,Datentyp,Einheit,Deutschland,AEP Knappheit
 19.12.2026,UTC,16:15,16:30,NRV-Saldo,Betrieblich,MW,-238.704,0.0,0.0,0.0
 19.12.2026,UTC,16:30,16:45,NRV-Saldo,Betrieblich,MW,-87.683,0.0,0.0,0.0
 19.12.2026,UTC,16:45,17:00,NRV-Saldo,Betrieblich,MW,-347.757,0.0,0.0,0.0
-19.12.2026,UTC,17:00,17:15,NRV-Saldo,Betrieblich,MW,,,,
+19.12.2026,UTC,17:00,17:15,NRV-Saldo,Betrieblich,MW,154.192,0.0,0.0,0.0
+19.12.2026,UTC,17:15,17:30,NRV-Saldo,Betrieblich,MW,525.135,0.0,0.0,0.0
+19.12.2026,UTC,17:30,17:45,NRV-Saldo,Betrieblich,MW,597.899,0.0,0.0,0.0
+19.12.2026,UTC,17:45,18:00,NRV-Saldo,Betrieblich,MW,497.915,0.0,0.0,0.0
+19.12.2026,UTC,18:00,18:15,NRV-Saldo,Betrieblich,MW,733.183,0.0,0.0,0.0
+19.12.2026,UTC,18:15,18:30,NRV-Saldo,Betrieblich,MW,766.143,0.0,0.0,0.0
+19.12.2026,UTC,18:30,18:45,NRV-Saldo,Betrieblich,MW,-79.75,0.0,0.0,0.0
+19.12.2026,UTC,18:45,19:00,NRV-Saldo,Betrieblich,MW,75.24,0.0,0.0,0.0
+19.12.2026,UTC,19:00,19:15,NRV-Saldo,Betrieblich,MW,-301.537,0.0,0.0,0.0
+19.12.2026,UTC,19:15,19:30,NRV-Saldo,Betrieblich,MW,51.505,0.0,0.0,0.0
+19.12.2026,UTC,19:30,19:45,NRV-Saldo,Betrieblich,MW,-437.014,0.0,0.0,0.0
+19.12.2026,UTC,19:45,20:00,NRV-Saldo,Betrieblich,MW,-433.766,0.0,0.0,0.0
+19.12.2026,UTC,20:00,20:15,NRV-Saldo,Betrieblich,MW,77.386,0.0,0.0,0.0
