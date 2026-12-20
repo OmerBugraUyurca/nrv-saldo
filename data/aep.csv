@@ -33403,4 +33403,16 @@ Datum,Zeitzone,von,bis,Datenkategorie,Datentyp,Einheit,AEP-Schätzer,Status
 19.12.2026,UTC,22:15,22:30,AEP-Schätzer,Betrieblich,EUR/MWh,186.49,0.0
 19.12.2026,UTC,22:30,22:45,AEP-Schätzer,Betrieblich,EUR/MWh,201.31,0.0
 19.12.2026,UTC,22:45,23:00,AEP-Schätzer,Betrieblich,EUR/MWh,134.56,0.0
-19.12.2026,UTC,23:00,23:15,AEP-Schätzer,Betrieblich,EUR/MWh,,
+19.12.2026,UTC,23:00,23:15,AEP-Schätzer,Betrieblich,EUR/MWh,104.66,0.0
+19.12.2026,UTC,23:15,23:30,AEP-Schätzer,Betrieblich,EUR/MWh,99.95,0.0
+19.12.2026,UTC,23:30,23:45,AEP-Schätzer,Betrieblich,EUR/MWh,108.61,0.0
+19.12.2026,UTC,23:45,00:00,AEP-Schätzer,Betrieblich,EUR/MWh,135.61,0.0
+20.12.2026,UTC,00:00,00:15,AEP-Schätzer,Betrieblich,EUR/MWh,104.85,0.0
+20.12.2026,UTC,00:15,00:30,AEP-Schätzer,Betrieblich,EUR/MWh,87.85,0.0
+20.12.2026,UTC,00:30,00:45,AEP-Schätzer,Betrieblich,EUR/MWh,95.57,0.0
+20.12.2026,UTC,00:45,01:00,AEP-Schätzer,Betrieblich,EUR/MWh,115.02,0.0
+20.12.2026,UTC,01:00,01:15,AEP-Schätzer,Betrieblich,EUR/MWh,58.65,0.0
+20.12.2026,UTC,01:15,01:30,AEP-Schätzer,Betrieblich,EUR/MWh,57.72,0.0
+20.12.2026,UTC,01:30,01:45,AEP-Schätzer,Betrieblich,EUR/MWh,55.87,0.0
+20.12.2026,UTC,01:45,02:00,AEP-Schätzer,Betrieblich,EUR/MWh,,
+20.12.2026,UTC,02:00,02:15,AEP-Schätzer,Betrieblich,EUR/MWh,,
